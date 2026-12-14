@@ -1,2 +1,7 @@
-# blog
-# My Blog  A collection of articles, tutorials, and project breakdowns focused on web development, multimedia, and e-commerce.  ## What's inside - Practical guides and code snippets from real builds - Notes on front-end layout, UX, and digital marketing - Experiments and work-in-progress write-ups
+# M Motors: 24/7 luxury car rental, Tunis
+
+Run: `php -S localhost:8080` in this folder (PHP 8.1+), then open http://localhost:8080
+
+Photos and logo are in `assets/img/`.
+
+Bookings and accounts are saved in `../mmotors-data/` (outside the site folder).
